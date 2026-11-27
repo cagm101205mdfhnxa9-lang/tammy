@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel Hidalgo y Costilla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Spectral:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="nav__brand" href="#inicio">🎃 Hidalgo</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">Menú</button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#biografia">Biografía</a>
+      <a href="#lugar">El lugar</a>
+      <a href="#acontecimiento">El acontecimiento</a>
+      <a href="#sobre-mi">Sobre mí</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+      <div class="hero__moon" aria-hidden="true"></div>
+      <div class="hero__bats" id="bats" aria-hidden="true"></div>
+      <p class="hero__date">16 de septiembre de 1810, una madrugada que nadie olvidó</p>
+      <h1 class="hero__title">Miguel Hidalgo<br>y Costilla</h1>
+      <p class="hero__lead">El sacerdote que hizo sonar la campana de Dolores en plena madrugada y despertó a todo un país.</p>
+      <a class="btn btn--ghost" href="#biografia">Conocer su historia</a>
+    </section>
+
+    <!-- BIOGRAFÍA -->
+    <section class="section" id="biografia">
+      <div class="section__head">
+        <h2>🦇 Biografía</h2>
+        <p>Maestro, rector y párroco antes de convertirse en líder de un movimiento.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <span class="timeline__year">1753</span>
+          <div>
+            <h3>Nace en Guanajuato</h3>
+            <p>Miguel Hidalgo nace el 8 de mayo en la hacienda de Corralejo, cerca de Pénjamo, en una familia criolla dedicada a la administración de haciendas.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">1765</span>
+          <div>
+            <h3>Estudia en Valladolid</h3>
+            <p>Ingresa al Colegio de San Nicolás, donde destaca en teología, filosofía y lenguas. Más tarde continúa su formación en la Ciudad de México.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">1790</span>
+          <div>
+            <h3>Rector del Colegio de San Nicolás</h3>
+            <p>Se vuelve maestro y rector. Es conocido por sus ideas ilustradas y por su interés en los libros que circulaban en Europa.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">1803</span>
+          <div>
+            <h3>Párroco de Dolores</h3>
+            <p>Se instala en el pueblo de Dolores. Allí impulsa talleres de alfarería, curtiduría, seda y cultivo de vid para ayudar a las comunidades locales.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">1810</span>
+          <div>
+            <h3>Se une a la conspiración</h3>
+            <p>Se suma a los planes de Ignacio Allende y Juan Aldama en Querétaro para organizar un levantamiento contra el gobierno virreinal.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">1811</span>
+          <div>
+            <h3>Captura y muerte</h3>
+            <p>Es capturado el 21 de marzo en Acatita de Baján y fusilado el 30 de julio en Chihuahua. Su lucha continuó después de él.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- LUGAR -->
+    <section class="section section--dark" id="lugar">
+      <div class="section__head">
+        <h2>🏚️ El lugar del acontecimiento</h2>
+        <p>Dolores, hoy Dolores Hidalgo, Cuna de la Independencia Nacional.</p>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <p>Dolores es un pueblo del estado de Guanajuato, en el centro de México. En 1810 era un lugar de comerciantes, artesanos y campesinos, y su párroco era Miguel Hidalgo.</p>
+          <p>El centro del pueblo gira en torno a la Parroquia de Nuestra Señora de los Dolores, la iglesia donde Hidalgo llamó a la gente a levantarse.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Estado</dt><dd>Guanajuato</dd></div>
+          <div><dt>Lugar clave</dt><dd>Parroquia de Nuestra Señora de los Dolores</dd></div>
+          <div><dt>Otro sitio para visitar</dt><dd>Casa de Hidalgo, hoy museo</dd></div>
+          <div><dt>Nombre actual</dt><dd>Dolores Hidalgo, Cuna de la Independencia Nacional</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ACONTECIMIENTO -->
+    <section class="section" id="acontecimiento">
+      <div class="section__head">
+        <h2>🔔 El acontecimiento: el Grito de Dolores</h2>
+        <p>Una madrugada que cambió la historia del país.</p>
+      </div>
+
+      <div class="event">
+        <blockquote class="event__bell">
+          <p>La noche del 15 de septiembre de 1810 se descubrió la conspiración de Querétaro.</p>
+        </blockquote>
+
+        <div class="event__text">
+          <p>Josefa Ortiz de Domínguez, esposa del corregidor de Querétaro, logró avisar a los conspiradores que el plan había sido descubierto. El aviso llegó a Dolores en plena noche.</p>
+          <p>Ante el riesgo de ser arrestados, Hidalgo, Allende y Aldama decidieron adelantar el levantamiento. En la madrugada del 16 de septiembre, Hidalgo mandó tocar la campana de la parroquia y llamó al pueblo a unirse a la lucha.</p>
+          <p>Miles de personas, en su mayoría campesinos e indígenas, salieron tras él. Así comenzó la guerra de Independencia de México, que duraría once años y terminaría en 1821.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section section--accent" id="sobre-mi">
+      <div class="section__head">
+        <h2>👻 Sobre mí</h2>
+      </div>
+
+      <div class="about">
+        <div>
+          <h3 id="aboutName">tamarindos</h3>
+          <p id="aboutText">vendo tamarindos.</p>
+        </div>
+        <div class="about__cta">
+          <p>¿Tienes una pregunta o un comentario?</p>
+          <button class="btn btn--solid" id="whatsappBtn" type="button">👻preguntame el precio de los tamarindos</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🎃 Página hecha como trabajo sobre Miguel Hidalgo y Costilla. Feliz Halloween.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
